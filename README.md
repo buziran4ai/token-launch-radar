@@ -1,15 +1,15 @@
 # Token Launch Radar
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/buziran4ai/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/buziran4ai/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 A dashboard that finds DeFi protocols which **record no token** on DefiLlama (and are not a
 wrapped, staked or bridged product of a token that already trades), ranks them by the implied
 value of a hypothetical launch, and gives a concrete, costed farm plan for each one.
 
-Built for make.fun's "Build the best token launch radar" bounty. Status: **built locally, not
-submitted**. Before any submission, replace the badge/repo placeholders with the real public
-repository, add `.makefun/owner.json` naming the entrant's own Solana wallet (or link GitHub),
-and bundle the agent transcripts with the make.fun kit CLI.
+Built for make.fun's "Build the best token launch radar" bounty.
+
 
 ## Run it
 
